@@ -11,7 +11,7 @@ Pour cela, nous allons utiliser les sources de données suivantes :
 <br>[Données earthenginepartners](https://earthenginepartners.appspot.com/science-2013-global-forest)
 
 Nous avons commencé à créer des premières esquisses de ce à quoi pourraient ressembler nos visualisations, nous les améliorerons au fur et à mesure de la réalisation du projet :
-![image](uploads/3ed32a8adf6c7d1b1ad40a786c23a0cf/image.png)
+![image](C:\Users\pltre\Desktop)
 <br>Cette représentation permettrait de d'illustrer à travers une carte du monde les endroits impactés par la déforestations ainsi que les causes de cette déforestation.
 <br><br><br>
 ![image](uploads/502d17c185bbcbaf0d330ad49e6cd6d2/image.png)
