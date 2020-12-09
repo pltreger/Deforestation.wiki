@@ -1,6 +1,11 @@
 # Ancienne Esquisse
 _Ici on peut voir les esquisses du 02/12_
 
+
+Pour cela, nous allons utiliser les sources de données suivantes :
+<br>[Données globalforestwatch](https://data.globalforestwatch.org/)
+<br>[Données earthenginepartners](https://earthenginepartners.appspot.com/science-2013-global-forest)
+
 Nous avons commencé à créer des premières esquisses de ce à quoi pourraient ressembler nos visualisations, nous les améliorerons au fur et à mesure de la réalisation du projet :
 ![image](https://cdn.discordapp.com/attachments/779741243877621783/783790512242425886/unknown.png)
 <br>Cette représentation permettrait de d'illustrer à travers une carte du monde les endroits impactés par la déforestations ainsi que les causes de cette déforestation.
