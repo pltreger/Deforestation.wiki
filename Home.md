@@ -8,7 +8,7 @@ Nous avons décidé de représenter à travers ce projet l'impact de l'Homme sur
 Notre problématique principale est : **“Comment pourrait-on montrer les différents facteurs humain responsable de la déforestation ?”**.
 
 [Document de cadrage](Document-de-cadrage)
-<br>[Ancienne-Esquisse](Ancienne-Esquisse)
+<br>[Anciennes Esquisses](Ancienne-Esquisse)
 
 
 
