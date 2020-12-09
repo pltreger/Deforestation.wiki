@@ -1,11 +1,9 @@
-# Document de Cadrage
-
-## Quel est le problème abordé, à quel besoin répondez vous ?
+# Quel est le problème abordé, à quel besoin répondez vous ?
 
 L’objectif de notre data visualisation est de répondre à notre problématique principale qui est : **“Comment pourrait-on montrer les différents facteurs humain responsable de la déforestation ?”**.
 Le but est réellement de pouvoir montrer tout d’abord les différents facteurs humain qui peuvent causer des déforestations et ensuite de pouvoir voir l’impact actuel de ces facteurs sur notre planète. L'intérêt serait de visualiser l’ampleur de ses dégâts depuis ces dernières années, pour mesurer l’impact de de l’être humain sur nos forêts.
 
-## A qui s’adresse la visualisation, quelles tâches seront effectuées au travers de votre projet ?
+# A qui s’adresse la visualisation, quelles tâches seront effectuées au travers de votre projet ?
 
 Notre projet s’adresse à tout type de personne, de tout âge. En effet, on ne vise aucun public en particulier, nous partons du principe que la déforestation de nos  forêts concerne absolument tout le monde. Ainsi nous pourrons sensibiliser un maximum de personnes. Nous devrons donc prendre en compte cela lors de la réalisation des visualisations afin que toute personne puisse les comprendre.
 
@@ -25,7 +23,7 @@ Cette tâche nous permet tout d’abord de donner un aperçu de l’ampleur de l
 **3. Indiquer la part des responsabilités humaines sur la déforestation**  
 Le but de notre projet se base sur le fait de montrer l’ampleur actuelle des facteurs humains de la déforestation. Il est donc important de pouvoir bien faire visualiser cela.
 
-## Sources de données choisies
+# Sources de données choisies
 Pour ce projet, nous allons nous baser sur différentes bases de données :
 * [Tree Cover loss de Global Forest Watch](https://data.globalforestwatch.org/datasets/tree-cover-loss-hansen-umd-google-usgs-nasa-1) : cette base de données a été créée en collaboration entre la NASA, Google, l’USGS et le laboratoire GLAD (Global Land Analysis & Discovery) de l'université du Maryland. Elle contient les mesures des zones de perte de surface forestière sur l’ensemble du territoire mondial. Cependant cette base de données ne contient que des données entre 2000 et 2019, nous ne pourrons donc pas faire la comparaison avec des années antérieures.
 
@@ -39,7 +37,7 @@ En cas de problème ou d’imprévu lié à une de ces bases de données, nous p
 
 La base de données principale sera celle sur la perte de la surface forestière, les autres bases de données nous permettront de montrer les causes de cette déforestation.
 
-## Travaux important liés au projet
+# Travaux important liés au projet
 
 Voici 3 projets liés au nôtre :
 
@@ -65,7 +63,7 @@ Cette visualisation nous intéresse, notamment pour sa deuxième partie, celle q
    
 Le principal défaut de cette visualisation est qu’il est assez ancien. En effet, elle date de 2010. Dix années se sont écoulées depuis. Ce ne sont plus les mêmes taux de changement, ni les mêmes pays qui ont les taux les plus négatifs. Comme dit dans le précédent paragraphe, il aurait pu être aussi possible de faire un graphe avec les différents pays dont on a des valeurs positives ou  négatives plutôt que de faire par région.
 
-## Organisation
+# Organisation
 
 Afin de réaliser ce projet, nous avons mis en place plusieurs moyens de communications. Dans un premier temps nous avons créé un dépôt GitHub afin de pouvoir y regrouper les codes que nous réaliserons. Nous avons également créé un serveur Discord afin de pouvoir communiquer sur projet et son avancement. Nous avons aussi un dossier drive pour partager des fichiers et compléter des documents tous ensemble, notamment ce document.
 
@@ -79,7 +77,7 @@ Rôles :
 
 Ces rôles ne sont qu’à titre indicatif et ne sont pas encore définitif, il y a de forte chance que cela change encore.
 
-## Scan des esquisses finales
+# Scan des esquisses finales
 
 Tout d’abord, nous envisageons une introduction qui aura pour but de sensibiliser et alerter le public à propos de la déforestation. Elle correspond à la tâche 1. vu précédemment. Voici la première esquisse concernant cette partie :
 ![](https://cdn.discordapp.com/attachments/779741243877621783/785891479281074226/unknown.png)   
