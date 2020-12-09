@@ -23,7 +23,7 @@ Cette tâche nous permet tout d’abord de donner un aperçu de l’ampleur de l
 Le but de notre projet se base sur le fait de montrer l’ampleur des causes humaines sur la déforestation. Il est donc important que l'utilisateur puisse bien visualiser cela.
 
 # Sources de données choisies
-Pour ce projet, nous allons nous baser sur différentes bases de données :
+Pour ce projet, nous allons nous baser sur différentes sources de données :
 * [Tree Cover loss de Global Forest Watch](https://data.globalforestwatch.org/datasets/tree-cover-loss-hansen-umd-google-usgs-nasa-1) : cette base de données a été créée en collaboration entre la NASA, Google, l’USGS et le laboratoire GLAD (Global Land Analysis & Discovery) de l'université du Maryland. Elle contient les mesures des zones de perte de surface forestière sur l’ensemble du territoire mondial. Cependant cette base de données ne contient que des données entre 2000 et 2019, nous ne pourrons donc pas faire la comparaison avec des années antérieures.
 
 * [Données earthenv](https://www.earthenv.org/landcover.html) : ici, nous intégrerons les bases de données “Cultivated and Managed Vegetation” et “Urban/Built-up” cela nous permettra d’avoir des données sur l’agriculture et l’urbanisation. Cependant, cette base de données n’est pas très détaillée, il nous faudra donc passer un peu de temps à comprendre comment sont organisées les données.
