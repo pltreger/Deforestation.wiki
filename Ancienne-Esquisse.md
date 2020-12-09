@@ -1,2 +1,15 @@
 # Ancienne Esquisse
 _Ici on peut voir les esquisses du 02/12_
+
+Nous avons commencé à créer des premières esquisses de ce à quoi pourraient ressembler nos visualisations, nous les améliorerons au fur et à mesure de la réalisation du projet :
+![image](https://cdn.discordapp.com/attachments/779741243877621783/783790512242425886/unknown.png)
+<br>Cette représentation permettrait de d'illustrer à travers une carte du monde les endroits impactés par la déforestations ainsi que les causes de cette déforestation.
+<br><br><br>
+![image](https://cdn.discordapp.com/attachments/779741243877621783/783790292884914206/unknown.png)
+<br>Cette représentation montrerait le pourcentage de surface arborée perdue depuis une certaine année avec le nombre d'arbre auquel cela correspond.
+<br><br><br>
+![image](https://cdn.discordapp.com/attachments/779741243877621783/783790773216477235/unknown.png)
+<br>Cette visualisation montrerait le niveau de déforestation et leurs causes pour des pays sélectionnés par l'utilisateur.
+<br><br><br>
+![image](https://cdn.discordapp.com/attachments/779741243877621783/783792226530623488/unknown.png)
+<br>Cette dernière visualisation permet de représenter la part de chacune des causes de déforestation.
