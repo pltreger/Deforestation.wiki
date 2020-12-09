@@ -80,18 +80,24 @@ Ces rôles ne sont qu’à titre indicatif et ne sont pas encore définitif, il 
 # Scan des esquisses finales
 
 Tout d’abord, nous envisageons une introduction qui aura pour but de sensibiliser et alerter le public à propos de la déforestation. Elle correspond à la tâche 1. vu précédemment. Voici la première esquisse concernant cette partie :
+
 ![](https://cdn.discordapp.com/attachments/779741243877621783/785891479281074226/unknown.png)   
+
 Puis une deuxième esquisse composé des [chiffres de 2019 ](https://www.wri.org/blog/2020/06/global-tree-cover-loss-data-2019):
+
 ![](https://media.discordapp.net/attachments/779741243877621783/786278139374207056/unknown.png?width=1440&height=420)
 (Définition [Forêt Primaire](https://blog.globalforestwatch.org/data-and-research/primary-forests-definition-and-protection/))
 
 La prochaine esquisse correspond à notre tâche numéro 2. Elle est composée d’une carte qui nous permettra d’identifier les différentes zones de déforestation et leurs causes. Cette carte est aussi composée d’une timeline qui reste à définir.
+
 ![](https://media.discordapp.net/attachments/779741243877621783/785804570424377364/unknown.png)  
 
 La prochaine esquisse permettra de montrer le niveau de déforestation et leurs causes pour les pays sélectionnés. Pour ce qui concerne la sélection, cela dépendra du temps qu’on a, mais on pourrait envisager que ce soit l’utilisateur qui sélectionne les pays ou alors que ce soit prédéfini par nous.  
+
 ![](https://media.discordapp.net/attachments/779741243877621783/783790773216477235/unknown.png?width=950&height=676)
 
 Cette dernière visualisation permet de représenter la part de chacune des causes de déforestation. Cette esquisse n’est là qu’à titre indicatif, les pourcentages ne sont absolument pas les bons.
+
 ![](https://cdn.discordapp.com/attachments/779741243877621783/783792226530623488/unknown.png)
 
 
