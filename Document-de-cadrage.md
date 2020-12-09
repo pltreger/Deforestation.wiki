@@ -20,7 +20,7 @@ Nous parlerons tout d’abord de l’étendu de nos forêts actuelles, pour les 
 Cette tâche nous permet tout d’abord de donner un aperçu de l’ampleur de la déforestation actuelle dans le monde à notre public. Pour cette tâche nous souhaitons effectuer un aperçu en fonction du temps. Ainsi, le public pourra voir l’état de nos forêts, il y a X nombres d’années, et les comparer avec nos forêts d’aujourd’hui. Nous pensons que  pour l’utilisateur, il est important de visualiser nos forêts au fil des années, pour mesurer l’impact de la déforestation aujourd’hui.
 
 **3. Indiquer la part des responsabilités humaines sur la déforestation**  
-Le but de notre projet se base sur le fait de montrer l’ampleur actuelle des facteurs humains de la déforestation. Il est donc important de pouvoir bien faire visualiser cela.
+Le but de notre projet se base sur le fait de montrer l’ampleur des causes humaines sur la déforestation. Il est donc important que l'utilisateur puisse bien visualiser cela.
 
 # Sources de données choisies
 Pour ce projet, nous allons nous baser sur différentes bases de données :
