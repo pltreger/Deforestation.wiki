@@ -64,7 +64,7 @@ Le principal défaut de cette visualisation est qu’elle est assez ancienne. En
 
 # Organisation
 
-Afin de réaliser ce projet, nous avons mis en place plusieurs moyens de communications. Dans un premier temps nous avons créé un dépôt GitHub afin de pouvoir y regrouper les codes que nous réaliserons. Nous avons également créé un serveur Discord afin de pouvoir communiquer sur projet et son avancement. Nous avons aussi un dossier drive pour partager des fichiers et compléter des documents tous ensemble, notamment ce document.
+Afin de réaliser ce projet, nous avons mis en place plusieurs moyens de communications. Dans un premier temps nous avons créé un dépôt GitHub afin de pouvoir y regrouper les codes que nous réaliserons. Nous avons créé un serveur Discord afin de pouvoir communiquer sur projet et son avancement. Nous avons également un dossier drive pour partager des fichiers et compléter des documents tous ensemble, notamment ce document.
 
 Nous nous répartissons les tâches et travaillons à l’aide de sous groupe: certains se concentreront plus sur les données et d’autres sur l’interface web. Ce qui permettra d'avancer plus rapidement. Chaque sous-groupe doit tenir un calendrier des tâches et de l’avancée de ces tâches. Ainsi nous pourrons avancer dans notre projet tout en se tenant au courant de l’avancée de chaque tâche.
 
@@ -74,7 +74,7 @@ Rôles :
 * TREGER Pauline : Traitement de données - Développement D3 - Suivi
 * SOLOMON Maria : Traitement de données - Développement D3   
 
-Ces rôles ne sont qu’à titre indicatif et ne sont pas encore définitif, il y a de forte chance que cela change encore.
+Ces rôles ne sont qu’à titre indicatif et ne sont pas encore définitif, il y a de forte chance que cela change encore, cela dépendra de la quantité de travail que nous aurons à réaliser pour le traitement des données.
 
 # Scan des esquisses finales
 
@@ -91,7 +91,7 @@ La prochaine esquisse correspond à notre tâche numéro 2. Elle est composée d
 
 ![](https://media.discordapp.net/attachments/779741243877621783/785804570424377364/unknown.png)  
 
-La prochaine esquisse permettra de montrer le niveau de déforestation et leurs causes pour les pays sélectionnés. Pour ce qui concerne la sélection, cela dépendra du temps qu’on a, mais on pourrait envisager que ce soit l’utilisateur qui sélectionne les pays ou alors que ce soit prédéfini par nous.  
+La prochaine esquisse permettra de montrer le niveau de déforestation et leurs causes pour les pays sélectionnés. Pour ce qui concerne la sélection, cela dépendra du temps qu’on a, mais nous pourrions envisager que ce soit l’utilisateur qui sélectionne les pays ou alors que ce soit prédéfini par nous.  
 
 ![](https://media.discordapp.net/attachments/779741243877621783/783790773216477235/unknown.png?width=950&height=676)
 
