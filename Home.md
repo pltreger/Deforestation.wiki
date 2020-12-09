@@ -7,7 +7,9 @@ Pour ce projet de data visualization, nous sommes un groupe de 4 composé de :
 Nous avons décidé de représenter à travers ce projet l'impact de l'Homme sur la déforestation.
 Notre problématique principale est : **“Comment pourrait-on montrer les différents facteurs humain responsable de la déforestation ?”**.
 
+[Document de cadrage](Document-de-cadrage)
 [Ancienne-Esquisse](Ancienne-Esquisse)
+
 
 
 
