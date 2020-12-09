@@ -24,17 +24,17 @@ Le but de notre projet se base sur le fait de montrer l’ampleur des causes hum
 
 # Sources de données choisies
 Pour ce projet, nous allons nous baser sur différentes sources de données :
-* [Tree Cover loss de Global Forest Watch](https://data.globalforestwatch.org/datasets/tree-cover-loss-hansen-umd-google-usgs-nasa-1) : cette base de données a été créée en collaboration entre la NASA, Google, l’USGS et le laboratoire GLAD (Global Land Analysis & Discovery) de l'université du Maryland. Elle contient les mesures des zones de perte de surface forestière sur l’ensemble du territoire mondial. Cependant cette base de données ne contient que des données entre 2000 et 2019, nous ne pourrons donc pas faire la comparaison avec des années antérieures.
+* [Tree Cover loss de Global Forest Watch](https://data.globalforestwatch.org/datasets/tree-cover-loss-hansen-umd-google-usgs-nasa-1) : cette base de données a été créée en collaboration entre la NASA, Google, l’USGS et le laboratoire GLAD (Global Land Analysis & Discovery) de l'université du Maryland. Elle contient les mesures des zones de déforestation sur l’ensemble du territoire mondial. Cependant cette base de données ne contient que des données entre 2000 et 2019, nous ne pourrons donc pas faire la comparaison avec des années antérieures.
 
 * [Données earthenv](https://www.earthenv.org/landcover.html) : ici, nous intégrerons les bases de données “Cultivated and Managed Vegetation” et “Urban/Built-up” cela nous permettra d’avoir des données sur l’agriculture et l’urbanisation. Cependant, cette base de données n’est pas très détaillée, il nous faudra donc passer un peu de temps à comprendre comment sont organisées les données.
 
 * [Données NASA](https://earthdata.nasa.gov/earth-observation-data/near-real-time/firms/c6-mcd14dl) : cette base de données nous permettra d’obtenir les données concernant les feux de forêt responsables de la déforestation. Dans la documentation de cette base de données, il n’est pas indiqué l’intervalle de temps précis des données. Nous savons juste qu’elle contient au minimum les données pour les 7 dernières années, il nous faudra donc vérifier à quelle date commencent les données.
 
-* [Délimitation des pays](https://geojson-maps.ash.ms/) : nous utiliserons le GeoJSON que fournira ce site web afin de pouvoir afficher les données précédemment récoltées en fonction des pays.
+* [Délimitation des pays](https://geojson-maps.ash.ms/) : nous utiliserons le GeoJSON que nous fournira ce site web afin de pouvoir afficher les données précédemment récoltées en fonction des pays.
 
-En cas de problème ou d’imprévu lié à une de ces bases de données, nous pourrions en trouver d’autres. En effet, Global Forest Watch contient plusieurs bases de données sur la perte forestière, la NASA a d’autres bases de données sur les feux de forêt. Il nous faudra trouver d’autres sources de données pour les données sur l’agriculture et l’urbanisation.
+En cas de problème ou d’imprévu lié à une de ces bases de données, nous pourrions en trouver d’autres. En effet, Global Forest Watch contient plusieurs bases de données sur la perte forestière, la NASA a d’autres bases de données sur les feux de forêt. Il nous faudra trouver d’autres sources pour les données sur l’agriculture et l’urbanisation.
 
-La base de données principale sera celle sur la perte de la surface forestière, les autres bases de données nous permettront de montrer les causes de cette déforestation.
+La base de données principale sera celle sur la perte de la surface forestière, les autres bases de données nous permettront de montrer les causes humaines de cette déforestation.
 
 # Travaux important liés au projet
 
