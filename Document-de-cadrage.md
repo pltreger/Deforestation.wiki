@@ -14,7 +14,7 @@ A travers notre projet, nous pourrons :
 
 **1. Alerter de l’augmentation de la déforestation sur une période donnée**  
 Cette tâche nous permet d’alerter et de sensibiliser notre public sur l’état de la déforestation avec des chiffres. Nous sommes partit sur différents types de chiffres :
-Nous parlerons tout d’abord de l’étendu de nos forêts actuelles, pour les comparer aux récents chiffres d’[une étude de 2019](https://www.wri.org/blog/2020/06/global-tree-cover-loss-data-2019) sur l’ampleur de la déforestation actuelle.
+Nous parlerons tout d’abord de l’étendu de nos forêts actuelles, pour les comparer, ensuite, aux récents chiffres d’[une étude de 2019](https://www.wri.org/blog/2020/06/global-tree-cover-loss-data-2019) sur l’ampleur de la déforestation actuelle.
 
 **2. Identification des zones de déforestation partout autour du monde**  
 Cette tâche nous permet tout d’abord de donner un aperçu de l’ampleur de la déforestation actuelle dans le monde à notre public. Pour cette tâche nous souhaitons effectuer un aperçu en fonction du temps. Ainsi, le public pourra voir l’état de nos forêts, il y a X nombres d’années, et les comparer avec nos forêts d’aujourd’hui. Nous pensons que  pour l’utilisateur, il est important de visualiser nos forêts au fil des années, pour mesurer l’impact de la déforestation aujourd’hui.
