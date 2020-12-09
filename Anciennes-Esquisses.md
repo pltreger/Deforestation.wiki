@@ -2,7 +2,7 @@
 _Ici on peut voir les esquisses du 02/12_
 
 
-Pour cela, nous allons utiliser les sources de données suivantes :
+Pour ce projet, nous allons utiliser les sources de données suivantes :
 <br>[Données globalforestwatch](https://data.globalforestwatch.org/)
 <br>[Données earthenginepartners](https://earthenginepartners.appspot.com/science-2013-global-forest)
 
