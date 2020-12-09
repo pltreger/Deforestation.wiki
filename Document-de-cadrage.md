@@ -1,7 +1,7 @@
 # Quel est le problème abordé, à quel besoin répondez vous ?
 
 L’objectif de notre data visualisation est de répondre à notre problématique principale qui est : **“Comment pourrait-on montrer les différents facteurs humain responsables de la déforestation ?”**.
-<br>Dans un premier temps, le but est de pouvoir montrer les différents facteurs humain qui peuvent causer des déforestations et ensuite de pouvoir voir l’impact actuel de ces facteurs sur notre planète. L'intérêt serait de visualiser l’ampleur de ses dégâts depuis ces dernières années, pour mesurer l’impact de de l’être humain sur nos forêts.
+<br>Dans un premier temps, le but est de pouvoir montrer les différents facteurs humain pouvant causer de la déforestation et ensuite de pouvoir voir l’impact actuel de ces facteurs sur notre planète. L'intérêt serait de visualiser l’ampleur de ses dégâts depuis ces dernières années, pour mesurer l’impact de de l’être humain sur nos forêts.
 
 # A qui s’adresse la visualisation, quelles tâches seront effectuées au travers de votre projet ?
 
