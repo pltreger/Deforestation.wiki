@@ -1,5 +1,5 @@
 # Anciennes Esquisses
-_Ici on peut voir les esquisses du 02/12_
+_Ici nous pouvons voir les esquisses du 02/12_
 
 
 Pour ce projet, nous allons utiliser les sources de données suivantes :
