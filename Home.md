@@ -9,7 +9,7 @@ Notre problématique principale est : **“Comment pourrait-on montrer les diff�
 
 [Document de cadrage](Document-de-cadrage)
 <br>[Document de cadrage intermédiaire](Document-de-cadrage-intermédiaire)
-<br>[Cahier-d'avancement](Cahier-d'avancement)
+<br>[Cahier d'avancement](Cahier-d'avancement)
 <br>[Anciennes Esquisses](Anciennes-Esquisses)
 
 
