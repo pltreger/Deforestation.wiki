@@ -93,7 +93,7 @@ Nous avons finalement décidé de modifié cette visualisation et de la remplace
 
 ![](https://media.discordapp.net/attachments/779741243877621783/785804570424377364/unknown.png)  
 
-La prochaine esquisse permettra de montrer le niveau de déforestation et leurs causes pour les pays sélectionnés. Pour ce qui concerne la sélection, cela dépendra du temps qu’on a, mais nous pourrions envisager que ce soit l’utilisateur qui sélectionne les pays ou alors que ce soit prédéfini par nous.  
+La prochaine esquisse permettra de montrer le niveau de déforestation et leurs causes pour les pays sélectionnés. Pour ce qui concerne la sélection, cela dépendra du temps qu’on a, mais nous pourrions envisager que ce soit l’utilisateur qui sélectionne les pays ou alors que ce soit prédéfini par nous. Cette visualisation permettra de comparer le niveau de déforestation par cause entre les pays. 
 
 ![](https://media.discordapp.net/attachments/779741243877621783/783790773216477235/unknown.png?width=950&height=676)
 
