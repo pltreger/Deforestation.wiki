@@ -90,4 +90,5 @@ L'objectif de ce document est de suivre au fur et à mesure la progression de no
 <br>Design : implémentation de tous les graphiques, mise en page
 
 **19/01**
-<br>Création graphique en bar de la déforestation mondiale par cause de 2001 à 2019
+<br>Création graphique en bar de la déforestation mondiale par cause de 2001 à 2019 accessible en cliquant sur un onglet pour changer de visualisation
+<br>Modification du graphique pour comparer les différents pays et le type de déforestation, en en créant 6 sur 6 années différentes afin de voir l'évolution
