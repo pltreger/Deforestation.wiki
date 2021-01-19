@@ -88,3 +88,6 @@ L'objectif de ce document est de suivre au fur et à mesure la progression de no
 
 **11/01**
 <br>Design : implémentation de tous les graphiques, mise en page
+
+**19/01**
+<br>Création graphique en bar de la déforestation mondiale par cause de 2001 à 2019
