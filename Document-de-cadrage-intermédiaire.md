@@ -1,4 +1,4 @@
-Ce document à été réalisé à la suite de la séance banalisée pour le projet à la date du 14/12/20 après avoir pris connaissance du peer-review et du retour du professeur, Aurélien Tabard.
+Ce document à été réalisé à la suite de la séance banalisée pour le projet à la date du 14/12/20 après avoir pris connaissance du peer-review et du retour de l'enseignant, Aurélien Tabard.
 
 # Quel est le problème abordé, à quel besoin répondez vous ?
 
@@ -86,12 +86,7 @@ Tout d’abord, nous envisageons une introduction qui aura pour but de sensibili
 Puis une deuxième esquisse composé des [chiffres de 2019 ](https://www.wri.org/blog/2020/06/global-tree-cover-loss-data-2019):
 
 ![](https://media.discordapp.net/attachments/779741243877621783/786278139374207056/unknown.png?width=1440&height=420)
-(Définition [Forêt Primaire](https://blog.globalforestwatch.org/data-and-research/primary-forests-definition-and-protection/))
-
-La prochaine esquisse correspond à notre tâche numéro 2. Elle est composée d’une carte qui nous permettra d’identifier les différentes zones de déforestation et leurs causes. Cette carte est aussi composée d’une timeline qui reste à définir.
-Nous avons finalement décidé de modifié cette visualisation et de la remplacer par deux visualisations complémentaires. Une première visualisation permettrait de réaliser un classement des pays selon leur déforestation, afin de pouvoir constater d'un coup d’œil quels sont les pays qui causent le plus de déforestation dans le plus. Nous combinerons cette visualisation par une visualisation montrant la courbe de déforestation par cause pour un pays sélectionné.
-
-![](https://media.discordapp.net/attachments/779741243877621783/785804570424377364/unknown.png)  
+(Définition [Forêt Primaire](https://blog.globalforestwatch.org/data-and-research/primary-forests-definition-and-protection/)) 
 
 La prochaine esquisse permettra de montrer le niveau de déforestation et leurs causes pour les pays sélectionnés. Pour ce qui concerne la sélection, cela dépendra du temps qu’on a, mais nous pourrions envisager que ce soit l’utilisateur qui sélectionne les pays ou alors que ce soit prédéfini par nous. Cette visualisation permettra de comparer le niveau de déforestation par cause entre les pays. 
 
@@ -100,5 +95,11 @@ La prochaine esquisse permettra de montrer le niveau de déforestation et leurs 
 Cette dernière visualisation permet de représenter la part de chacune des causes de déforestation. Cette esquisse n’est là qu’à titre indicatif, les pourcentages ne sont absolument pas les bons.
 
 ![](https://cdn.discordapp.com/attachments/779741243877621783/783792226530623488/unknown.png)
+
+# Modifications apportées
+Nous avions dans un premier temps prévu de faire une carte qui nous permettrait d’identifier les différentes zones de déforestation et leurs causes. Cette carte serait aussi composée d’une timeline qui reste à définir. Mais suite à la discussion avec l'enseignant nous avons finalement décidé de modifier cette visualisation et de la remplacer par deux visualisations complémentaires. Une première visualisation permettrait de réaliser un classement des pays selon leur déforestation, afin de pouvoir constater d'un coup d’œil quels sont les pays qui causent le plus de déforestation dans le plus. Nous combinerons cette visualisation par une visualisation montrant la courbe de déforestation par cause pour un pays sélectionné.
+
+![](https://media.discordapp.net/attachments/779741243877621783/785804570424377364/unknown.png) 
+
 
 
