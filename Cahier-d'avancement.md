@@ -52,7 +52,7 @@ L'objectif de ce document est de suivre au fur et à mesure la progression de no
 - Graphique détaillé pour comparer les différents pays et le type de déforestation
 - Graphique détaillé pour chaque pays avec le nombre d’arbre coupé par type de déforestation  
   
-<br>Répartition individuel de ces graphiques
+<br>**Répartition individuel des graphiques**
 <br>**Mise en place d'un googledoc** contenant une liste des différentes visualisations avec pour chacune des idées de type de visualisations. Il permet aussi de voir l'avancée de chacun et de se répartir les tâches. [Voici le lien.](https://docs.google.com/document/d/14dU_FkfELwEW-Dsy_dgIrCSLZ0OXuevgJgcMAbbTd5I/edit?usp=sharing)
 
 ## **02/01 - 09/01**
